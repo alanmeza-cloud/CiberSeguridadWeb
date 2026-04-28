@@ -1,0 +1,80 @@
+<web-app xmlns="http://java.sun.com/xml/ns/javaee"
+         version="3.0">
+
+    <welcome-file-list>
+        <welcome-file>login.jsp</welcome-file>
+    </welcome-file-list>
+
+    <!-- LOGIN -->
+    <servlet>
+        <servlet-name>LoginServlet</servlet-name>
+        <servlet-class>servlets.LoginServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>LoginServlet</servlet-name>
+        <url-pattern>/LoginServlet</url-pattern>
+    </servlet-mapping>
+
+    <!-- REGISTRO -->
+    <servlet>
+        <servlet-name>RegistroServlet</servlet-name>
+        <servlet-class>servlets.RegistroServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>RegistroServlet</servlet-name>
+        <url-pattern>/RegistroServlet</url-pattern>
+    </servlet-mapping>
+
+    <!-- AGREGAR -->
+    <servlet>
+        <servlet-name>ConsejoServlet2</servlet-name>
+        <servlet-class>servlets.ConsejoServlet2</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>ConsejoServlet2</servlet-name>
+        <url-pattern>/ConsejoServlet2</url-pattern>
+    </servlet-mapping>
+
+    <!-- UPDATE -->
+    <servlet>
+        <servlet-name>UpdateConsejoServlet</servlet-name>
+        <servlet-class>servlets.UpdateConsejoServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>UpdateConsejoServlet</servlet-name>
+        <url-pattern>/UpdateConsejoServlet</url-pattern>
+    </servlet-mapping>
+
+    <!-- DELETE -->
+    <servlet>
+        <servlet-name>DeleteConsejoServlet</servlet-name>
+        <servlet-class>servlets.DeleteConsejoServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>DeleteConsejoServlet</servlet-name>
+        <url-pattern>/DeleteConsejoServlet</url-pattern>
+    </servlet-mapping>
+
+    <!-- LOGOUT -->
+   <servlet>
+    <servlet-name>CerrarSesionServlet</servlet-name>
+    <servlet-class>servlets.CerrarSesionServlet</servlet-class>
+</servlet>
+
+<servlet-mapping>
+    <servlet-name>CerrarSesionServlet</servlet-name>
+    <url-pattern>/CerrarSesionServlet</url-pattern>
+</servlet-mapping>
+
+    <!-- WAF -->
+    <filter>
+        <filter-name>WAF</filter-name>
+        <filter-class>filtros.WAFSimulado</filter-class>
+    </filter>
+
+    <filter-mapping>
+        <filter-name>WAF</filter-name>
+        <url-pattern>/*</url-pattern>
+    </filter-mapping>
+
+</web-app>
